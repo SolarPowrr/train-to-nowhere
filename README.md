@@ -1,2 +1,2 @@
 # train-to-nowhere
-it is my Video Game
+Train to Nowhere is a visual novel about a murder mystery on a train.
